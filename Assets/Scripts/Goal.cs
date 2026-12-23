@@ -7,7 +7,7 @@ public class ScoreObj : MonoBehaviour
     public TextMeshProUGUI score;
     private int scoreValue = 0;
 
-//hellogit
+
 
     private void Start()
     {
@@ -36,3 +36,5 @@ public class ScoreObj : MonoBehaviour
         }
     }
 }
+
+//hello git whatsup?
